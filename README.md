@@ -4,7 +4,7 @@ A browser automation engine for AI agents: work out a web task once, save it as 
 
 **Introduction (Traditional Chinese): https://sona-orbit.github.io/shulu/**
 
-- **No dependencies.** Node.js built-ins only, nothing to `npm install`.
+- **No dependencies.** Node.js built-ins only, nothing to `npm install`. The whole engine is about 116 KB of code.
 - **Uses your installed Google Chrome** over the DevTools Protocol. No bundled browser to download.
 - **MCP server over stdio**, for Claude Code, Codex and other MCP clients. There is also a plain CLI.
 - **One profile per login.** Each profile is its own Chrome data folder, separate from your everyday Chrome.

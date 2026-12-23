@@ -48,6 +48,10 @@ table{border-collapse:collapse;width:100%}td,th{text-align:start;vertical-align:
 .top2{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end}.long{max-height:430px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
 .deck .long{max-height:38vh}
 @media print{.long{max-height:none}}
+.w{background:var(--code)}.lau{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:34px 20px}.lau li{flex:1 1 205px;max-width:300px;text-align:center}
+.wr{display:flex;align-items:center;justify-content:center;color:light-dark(#a87a1e,#dcb866)}.wr svg{flex:none;width:48px;height:110px}.wr .r{transform:scaleX(-1)}.wr p{margin:0 -8px;color:var(--ink);white-space:nowrap}
+.wr b{display:block;font-size:1.65rem;font-weight:800;line-height:1.15}.wr span{font-size:.875rem;font-weight:600}.n{color:var(--dim);font-size:.9375rem}.lau .n{margin:8px auto 0;max-width:15em}
+@media(max-width:600px){.lau li{max-width:none;flex-basis:100%}.lau .n{max-width:19em}.wr svg{width:56px;height:128px}.wr b{font-size:2rem}}
 .nav{display:none}
 .deck .s{display:none}.deck .s.on{display:grid;align-content:center;min-height:100vh}.deck .top.on{align-content:end}.deck footer{display:none}
 .deck .nav{display:flex;gap:8px;position:fixed;right:16px;bottom:16px;z-index:2}.nav .b{background:var(--bg);padding:0 16px}
@@ -73,6 +77,19 @@ table{border-collapse:collapse;width:100%}td,th{text-align:start;vertical-align:
 <g><rect x="350" y="196" width="180" height="42" rx="8" fill="#fff"/><text x="440" y="225" text-anchor="middle">第一次：探索</text></g>
 <g><rect x="722" y="318" width="204" height="42" rx="8" fill="#fff"/><text x="824" y="347" text-anchor="middle">之後：照流程走</text></g>
 </svg>
+</div></section>
+
+<section class="s w"><div class="in">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lf" viewBox="0 0 64 146"><g fill="currentColor"><path transform="translate(56.7 123.3) rotate(164) scale(1.05)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(56.7 123.3) rotate(228) scale(1.05)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(41.9 115.9) rotate(181) scale(0.99)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(41.9 115.9) rotate(245) scale(0.99)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(29.9 104.5) rotate(198) scale(0.94)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(29.9 104.5) rotate(262) scale(0.94)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(21.7 90.1) rotate(215) scale(0.89)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(21.7 90.1) rotate(279) scale(0.89)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(18.1 73.9) rotate(232) scale(0.83)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(18.1 73.9) rotate(296) scale(0.83)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(19.4 57.4) rotate(249) scale(0.78)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(19.4 57.4) rotate(313) scale(0.78)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(25.5 42.0) rotate(266) scale(0.72)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(25.5 42.0) rotate(330) scale(0.72)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(35.8 29.0) rotate(283) scale(0.67)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(35.8 29.0) rotate(347) scale(0.67)" d="M0 0Q9-8 21 0Q9 8 0 0z"/><path transform="translate(41.9 24.1) rotate(325) scale(.6)" d="M0 0Q9-8 21 0Q9 8 0 0z"/></g><path d="M64.3 125.1A56 56 0 0 1 41.9 24.1" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
+<h2>用現有的瀏覽器，不用再裝其他套件</h2>
+<ul class="lau">
+<li><div class="wr"><svg aria-hidden="true"><use href="#lf"/></svg><p><b>0 個</b><span>額外套件</span></p><svg class="r" aria-hidden="true"><use href="#lf"/></svg></div><p class="n">使用電腦上現有的 Chrome，不用另外安裝瀏覽器或套件。</p></li>
+<li><div class="wr"><svg aria-hidden="true"><use href="#lf"/></svg><p><b>116 KB</b><span>全部程式碼</span></p><svg class="r" aria-hidden="true"><use href="#lf"/></svg></div><p class="n">3,084 行，下載後就能執行。</p></li>
+<li><div class="wr"><svg aria-hidden="true"><use href="#lf"/></svg><p><b>8 倍</b><span>之後的速度</span></p><svg class="r" aria-hidden="true"><use href="#lf"/></svg></div><p class="n">同一件事，第一次 19.3 秒，之後 2.3 秒。</p></li>
+<li><div class="wr"><svg aria-hidden="true"><use href="#lf"/></svg><p><b>省 95%</b><span>登入資料空間</span></p><svg class="r" aria-hidden="true"><use href="#lf"/></svg></div><p class="n">一組實際使用的登入，從 1,341 MB 降到 68 MB。</p></li>
+<li><div class="wr"><svg aria-hidden="true"><use href="#lf"/></svg><p><b>通用</b><span>各種 AI 與系統</span></p><svg class="r" aria-hidden="true"><use href="#lf"/></svg></div><p class="n">支援 MCP 的 AI 都能接，也能用命令列；macOS 與 Linux。</p></li>
+</ul>
+<p class="n">執行需要 Node.js 22.13 以上。速度與空間為 Mac 上的單次實測，依網站與使用情況而異。</p>
 </div></section>
 
 <section class="s"><div class="in">
