@@ -1,0 +1,23 @@
+{
+  "name": "example-hacker-news-top",
+  "description": "讀 Hacker News 首頁前 10 則的標題與連結",
+  "site": "news.ycombinator.com",
+  "profile": "default",
+  "mutates": false,
+  "params": {},
+  "steps": [
+    { "goto": "https://news.ycombinator.com/" },
+    { "wait": { "css": "tr.athing", "nth": 0 } },
+    { "extract": {
+        "name": "stories",
+        "list": "tr.athing",
+        "limit": 10,
+        "fields": {
+          "title": { "css": ".titleline > a" },
+          "url": { "css": ".titleline > a", "attr": "href" }
+        },
+        "required": ["title", "url"]
+    } }
+  ],
+  "expect": [ { "min_rows": { "stories": 10 } } ]
+}

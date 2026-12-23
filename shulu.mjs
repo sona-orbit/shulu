@@ -258,6 +258,7 @@ const TOOLS = [
         params: { type: "object" },
         profile: { type: "string" },
         confirm: { type: "boolean" },
+        headless: { type: "boolean", description: "true＝背景開、不出現視窗" },
         keep_open: { type: "boolean" },
       },
       required: ["recipe"],

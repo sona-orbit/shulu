@@ -37,6 +37,18 @@ node cli.mjs close my-site                            # saves the login and quit
 
 Recipes with `"profile": "my-site"` then reuse that login.
 
+## Teach your agent to use it
+
+Paste [docs/prompt.md](docs/prompt.md) into your agent's instruction file (`CLAUDE.md`, `AGENTS.md`). It covers when to use Shulu, the recipe format, logins and confirmation rules.
+
+## Example recipes
+
+| Recipe | What it shows |
+|---|---|
+| `example-wikipedia-search` | A search with a parameter, extracting one record |
+| `example-hacker-news-top` | Extracting a list and requiring 10 rows |
+| `example-form-submit` | A form that is only submitted with `--confirm` |
+
 ## Limits by design
 
 - Never fills password fields, never solves captchas. It stops and returns `needs_help` with a screenshot.

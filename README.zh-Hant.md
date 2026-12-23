@@ -45,6 +45,10 @@ claude mcp add -s user shulu -- node "$PWD/shulu.mjs"
 
 加完之後在任何 Claude Code 對話裡都能用 `shulu` 底下的工具。Codex 等其他 MCP 客戶端一樣是用 stdio 啟動 `node shulu.mjs`。
 
+## 讓 AI 知道怎麼用
+
+把 [docs/prompt.md](docs/prompt.md) 的內容貼進 AI 的指示檔（`CLAUDE.md`、`AGENTS.md`）。範例流程有三個：`example-wikipedia-search`、`example-hacker-news-top`、`example-form-submit`（要 `--confirm` 才會送出）。
+
 ## 第一次使用：建立 profile 並登入
 
 大部分站點需要登入狀態。先用 CLI 開一個有畫面的分頁手動登入一次，之後同一個 profile

@@ -1,0 +1,19 @@
+{
+  "name": "example-form-submit",
+  "description": "在 Selenium 的公開測試表單填一段文字、選一個選項並送出",
+  "site": "www.selenium.dev",
+  "profile": "default",
+  "mutates": true,
+  "params": {
+    "message": { "description": "要填的文字", "required": true },
+    "choice": { "description": "下拉選單的選項（One、Two、Three）", "default": "Two" }
+  },
+  "steps": [
+    { "goto": "https://www.selenium.dev/selenium/web/web-form.html" },
+    { "fill": { "target": { "css": "#my-text-id" }, "value": "{message}" } },
+    { "select": { "target": { "css": "select[name='my-select']" }, "value": "{choice}" } },
+    { "click": { "role": "button", "text": "Submit" } },
+    { "wait": { "text_appears": "Received!" } }
+  ],
+  "expect": [ { "url_includes": "submitted-form.html" }, { "text": "Received!" } ]
+}
