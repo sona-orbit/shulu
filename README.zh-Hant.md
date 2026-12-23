@@ -247,3 +247,7 @@ evidence/              執行留下的截圖證據
 test/selftest.mjs      不開瀏覽器的自測腳本
 ```
 
+
+## 授權
+
+[MIT](LICENSE)：可以使用、修改、商用，保留版權聲明即可。

@@ -17,6 +17,7 @@ import { spawn } from "node:child_process";
 
 import * as recipesLib from "../lib/recipes.mjs";
 import * as runner from "../lib/runner.mjs";
+import { buildDraftSteps } from "../lib/recorder.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -184,6 +185,24 @@ function testRecipeValidation() {
 }
 
 // ---- 2g. executeRecipe 不開瀏覽器就能判斷的分支 --------------------------------
+
+/** 錄製草稿：密碼不會出現在任何步驟，點擊後的換頁不重開網址。 */
+function testRecordingDraft() {
+  const t = { css: "#a" };
+  const steps = buildDraftSteps([
+    { type: "navigation", url: "about:blank" },
+    { type: "navigation", url: "https://example.com/form?x=1" },
+    { type: "input", suggested_target: t, value: "你好" },
+    { type: "input", suggested_target: { css: "#p" }, value: null, is_password: true },
+    { type: "click", suggested_target: { text: "Go" }, text: "Go" },
+    { type: "navigation", url: "https://example.com/done?pw=secret" },
+    { type: "navigation", url: "https://example.com/next?pw=secret" },
+  ]);
+  assert(!JSON.stringify(steps).includes("secret"), "錄製草稿不應該出現密碼");
+  assertEqual(steps[0].goto, "https://example.com/form?x=1", "錄製草稿第一步應該是開網址，不含 about:blank");
+  assertEqual(steps[4].wait?.url_includes, "example.com/done", "點擊後的換頁應該記成等待");
+  assertEqual(steps[5].goto, "https://example.com/next", "輸入過密碼之後的網址應該去掉參數");
+}
 
 async function testExecuteRecipePureBranches() {
   console.log("\n== executeRecipe 純邏輯分支測試（不開瀏覽器） ==");
@@ -404,6 +423,7 @@ async function testMcpJsonRpc() {
 async function main() {
   testParamSubstitution();
   testRecipeValidation();
+  testRecordingDraft();
   await testExecuteRecipePureBranches();
   await testMcpJsonRpc();
 
