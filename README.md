@@ -1,5 +1,7 @@
 # Shulu (熟路)
 
+[![Shulu](docs/assets/og.jpg)](https://sonaorbit.app/shulu/)
+
 A browser automation engine for AI agents: work out a web task once, save it as a JSON recipe, then replay it in one call.
 
 **Introduction (Traditional Chinese): https://sona-orbit.github.io/shulu/**

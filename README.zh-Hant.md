@@ -1,5 +1,7 @@
 # 熟路（shulu）
 
+[![熟路](docs/assets/og.jpg)](https://sonaorbit.app/shulu/)
+
 「學一次，之後照流程跑」的瀏覽器自動化引擎。
 
 Claude 第一次用 MCP 工具逐步探索網頁（`inspect_page`），或由人手動操作錄下步驟
