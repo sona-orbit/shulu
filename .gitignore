@@ -1,0 +1,12 @@
+# Login cookies (Chrome user-data-dir per profile): sign in again on each machine
+profiles/
+# Run screenshots, regenerated on every run
+evidence/
+# Your own recipes, scripts and data stay local
+custom/
+experiments/
+recipes/*
+!recipes/example-*.json
+.DS_Store
+node_modules/
+__pycache__/

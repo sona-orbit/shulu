@@ -1,0 +1,36 @@
+{
+  "name": "example-wikipedia-search",
+  "description": "到中文維基百科搜尋關鍵字，擷取第一段摘要",
+  "site": "zh.wikipedia.org",
+  "profile": "default",
+  "mutates": false,
+  "params": {
+    "keyword": {
+      "description": "要搜尋的關鍵字",
+      "required": true
+    }
+  },
+  "steps": [
+    {
+      "goto": "https://zh.wikipedia.org/wiki/Special:Search?search={keyword|url}&go=Go",
+      "timeout": 20000
+    },
+    {
+      "wait": { "css": "#mw-content-text" },
+      "timeout": 15000
+    },
+    {
+      "extract": {
+        "name": "summary",
+        "fields": {
+          "title": { "css": "#firstHeading .mw-page-title-main" },
+          "paragraph": { "css": "#mw-content-text p" }
+        },
+        "required": ["paragraph"]
+      }
+    }
+  ],
+  "expect": [
+    { "selector": { "css": "#firstHeading" } }
+  ]
+}
