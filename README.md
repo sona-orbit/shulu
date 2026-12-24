@@ -4,7 +4,7 @@
 
 A browser automation engine for AI agents: work out a web task once, save it as a JSON recipe, then replay it in one call.
 
-**Introduction (Traditional Chinese): https://sona-orbit.github.io/shulu/**
+**Introduction: https://sonaorbit.app/shulu/** ([繁體中文](https://sonaorbit.app/shulu/zh-Hant/))
 
 - **No dependencies.** Node.js built-ins only, nothing to `npm install`. The whole engine is about 117 KB of code.
 - **Uses your installed Google Chrome** over the DevTools Protocol. No bundled browser to download.
@@ -41,7 +41,7 @@ Recipes with `"profile": "my-site"` then reuse that login.
 
 ## Teach your agent to use it
 
-Paste [docs/prompt.md](docs/prompt.md) into your agent's instruction file (`CLAUDE.md`, `AGENTS.md`). It covers when to use Shulu, the recipe format, logins and confirmation rules.
+Paste [docs/prompt.en.md](docs/prompt.en.md) (or the Traditional Chinese [docs/prompt.md](docs/prompt.md)) into your agent's instruction file (`CLAUDE.md`, `AGENTS.md`). It covers when to use Shulu, the recipe format, logins and confirmation rules.
 
 ## Example recipes
 
